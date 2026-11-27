@@ -10,15 +10,15 @@
 
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyADp2TDJxfMIQQixJ2hXfAuvqsnXxAz3uU",
-  authDomain: "hunger-king-xiv-treasure.firebaseapp.com",
-  databaseURL: "https://hunger-king-xiv-treasure-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "hunger-king-xiv-treasure",
-  storageBucket: "hunger-king-xiv-treasure.firebasestorage.app",
-  messagingSenderId: "780117256766",
-  appId: "1:780117256766:web:2fa3261dc44ac862ffbf6f",
-  measurementId: "G-41X0M3LZ13"
-};
+    apiKey: "AIzaSyADp2TDJxfMIQQixJ2hXfAuvqsnXxAz3uU",
+    authDomain: "hunger-king-xiv-treasure.firebaseapp.com",
+    databaseURL: "https://hunger-king-xiv-treasure-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "hunger-king-xiv-treasure",
+    storageBucket: "hunger-king-xiv-treasure.firebasestorage.app",
+    messagingSenderId: "780117256766",
+    appId: "1:780117256766:web:2fa3261dc44ac862ffbf6f",
+    measurementId: "G-41X0M3LZ13"
+  };
 
 // 檢查是否已設定 Firebase
 function isFirebaseConfigured() {
