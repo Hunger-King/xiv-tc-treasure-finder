@@ -8,16 +8,6 @@
 // 5. 啟用 Authentication > Anonymous 登入
 // 6. 啟用 Realtime Database
 
-// const firebaseConfig = {
-//     apiKey: "AIzaSyAKHBoYCzKcp0FJLhrmS3HTiOz82r2a9OM",
-//     authDomain: "ffxiv-treasure-hunt.firebaseapp.com",
-//     databaseURL: "https://ffxiv-treasure-hunt-default-rtdb.asia-southeast1.firebasedatabase.app",
-//     projectId: "ffxiv-treasure-hunt",
-//     storageBucket: "ffxiv-treasure-hunt.firebasestorage.app",
-//     messagingSenderId: "575722586919",
-//     appId: "1:575722586919:web:372bb33d00f09b2fb29f02"
-// };
-
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyADp2TDJxfMIQQixJ2hXfAuvqsnXxAz3uU",
