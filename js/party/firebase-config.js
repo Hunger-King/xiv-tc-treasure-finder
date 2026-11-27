@@ -22,6 +22,7 @@
 const firebaseConfig = {
   apiKey: "AIzaSyADp2TDJxfMIQQixJ2hXfAuvqsnXxAz3uU",
   authDomain: "hunger-king-xiv-treasure.firebaseapp.com",
+  databaseURL: "https://hunger-king-xiv-treasure-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "hunger-king-xiv-treasure",
   storageBucket: "hunger-king-xiv-treasure.firebasestorage.app",
   messagingSenderId: "780117256766",
